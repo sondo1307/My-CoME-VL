@@ -1,0 +1,8 @@
+torch>=2.1
+transformers>=4.44
+numpy
+# Optional, only for real encoder/LLM weights:
+#   accelerate
+#   sentencepiece
+#   pillow
+#   av            # video decoding for real datasets
